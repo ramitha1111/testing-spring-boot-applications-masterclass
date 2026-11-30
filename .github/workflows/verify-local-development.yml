@@ -13,6 +13,7 @@ jobs:
   verify-spring-boot-run:
     runs-on: ubuntu-24.04
     name: Verify spring-boot:run startup
+    timeout-minutes: 10
     steps:
       - name: Checkout code
         uses: actions/checkout@v6
@@ -40,6 +41,7 @@ jobs:
   verify-spring-boot-test-run:
     runs-on: ubuntu-24.04
     name: Verify spring-boot:test-run startup
+    timeout-minutes: 10
     steps:
       - name: Checkout code
         uses: actions/checkout@v6
